@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spin Card Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <main class="app-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Random Pure Pull System</span>
+        <h1>اسحب كارتك بالحظ وشوف مين اللاعب اللي هيكسر الدنيا.</h1>
+        <p>
+          نظام سحب عشوائي بالكامل، بقدرات مختلفة، وندرات تبدأ من
+          <strong>الهطف</strong>
+          لحد
+          <strong>احا انت جبته ازاي</strong>.
+        </p>
+        <div class="hero-actions">
+          <button id="spinButton" class="spin-button">SPIN CARD</button>
+          <button id="resetButton" class="ghost-button">مسح الكروت المكتسبة</button>
+        </div>
+      </div>
+
+      <div class="spin-stage">
+        <div class="spotlight"></div>
+        <div id="cardReveal" class="card-frame idle">
+          <div class="card-face card-back">
+            <span>?</span>
+          </div>
+          <div class="card-face card-front">
+            <div class="player-visual empty" id="playerVisual">
+              <img id="playerImage" alt="بطاقة اللاعب">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard">
+      <article class="panel">
+        <div class="panel-head">
+          <h3>آخر سحبة</h3>
+        </div>
+        <p id="lastPullText" class="panel-copy">
+          ولا سحبة لسه.
+        </p>
+      </article>
+
+      <article class="panel stats-panel">
+        <div class="panel-head">
+          <h3>إحصائياتك</h3>
+          <span id="totalCards" class="badge">0 كارت</span>
+        </div>
+        <div class="stats-grid" id="statsGrid"></div>
+      </article>
+    </section>
+
+    <section class="collection-section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Collection Vault</span>
+          <h2>الكروت المكتسبة</h2>
+        </div>
+        <p>كل سحبة بتتحفظ تلقائيًا على الجهاز عندك وتتقسم حسب الندرة.</p>
+      </div>
+      <div id="collectionGrid" class="collection-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
